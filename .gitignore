@@ -1,0 +1,33 @@
+# Build and test outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+*.exe
+*.pdb
+*.zip
+
+# IDE and local preferences
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+Thumbs.db
+.DS_Store
+
+# Serial captures, local settings and credentials
+captures/
+logs/
+*.log
+*.bin
+*.raw
+*.csv
+config.json
+.env
+.env.*
+*.pfx
+*.key
+*.pem
